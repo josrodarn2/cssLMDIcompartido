@@ -1,1 +1,1 @@
-Querido hdp, no te cagues tanto en el código que empieza a oler a diarrea de mono asíatico
+Querido proyecto personal de dos jovenes emprendedores estudiantes de 1 ASIR
